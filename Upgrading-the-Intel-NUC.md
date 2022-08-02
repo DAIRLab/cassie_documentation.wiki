@@ -43,7 +43,7 @@ Below is a table containing the materials we purchased to complete the installat
 
 
 ### Software Installation
-- A significant portion of this section follows the set-up instructions for the Caltech Cassie set up instructions written by Jenna Reher [[link]], we found it useful and highly recommend using it as an additional resource
+- A significant portion of this section follows the set-up instructions for the Caltech Cassie set up instructions written by Jenna Reher [link](https://github.com/jpreher/cassie_documentation), we found it very helpful and recommend using it as an additional resource
 - It is easier to set-up all the necessary software on the new NUC before placing it in Cassie. This can be done by using the NUC power brick that comes with the new NUC Make sure to use the heatsink and fan that comes with the new NUC up until you finally install the new NUC in Cassie.
 
 #### PREEMPT_FT Kernel
