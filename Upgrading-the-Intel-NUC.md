@@ -61,7 +61,7 @@ Below is a table containing the materials we purchased to complete the installat
 - Cassie has two heatsinks in the pelvis assembly that transfer the heat from the NUC and the Target PC to the aluminum chassis
 - The existing heatsink for the NUC was not compatible with the new NUC because the cpu on the new NUC is located in a slightly different position.
 - Our solution was to simply machine a new heatsink out of copper that offsets cutout location. This required access to a mill and taps
-- [[modded_heatsink.pdf]]
+- [drawing](https://github.com/DAIRLab/cassie_documentation/files/9245640/modded_heatsink.pdf)
 
 
 #### Installing the nuc
