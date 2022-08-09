@@ -38,13 +38,13 @@ Below is a table containing the materials we purchased to complete the installat
 | Phillips head screwdrivers | | |
 
 ### Notable Obstacles
-- newer generations of intel nucs have shifted the cpu position. This caused issues as the heatsink for the old nuc is not compatible with the new nuc. Our solution to the heatsink was to machine a new heatsink
+- newer generations of intel nucs have shifted the cpu position. This caused issues as the heatsink for the old nuc is not compatible with the new nuc. Our solution was to machine a new heatsink
 - Some other peripherals also changed with newer generations of nucs, we do not currently use additional peripherals but this may be a consideration for some labs
 
 
 ### Software Installation
-- A significant portion of this section follows the set-up instructions for the Caltech Cassie set up instructions written by Jenna Reher [link](https://github.com/jpreher/cassie_documentation), we found it very helpful and recommend using it as an additional resource
-- It is easier to set-up all the necessary software on the new NUC before placing it in Cassie. This can be done by using the NUC power brick that comes with the new NUC Make sure to use the heatsink and fan that comes with the new NUC up until you finally install the new NUC in Cassie.
+- A significant portion of this section follows the set-up instructions for the [Caltech Cassie set up instructions](https://github.com/jpreher/cassie_documentation) written by Jenna Reher, we found it very helpful and recommend using it as an additional resource
+- It is easier to set-up all the necessary software on the new NUC before placing it in Cassie. This can be done by using the NUC power brick that comes with the new NUC. Make sure to leave the stock heatsink and fan installed on the new NUC until the final installation in Cassie.
 
 #### PREEMPT_FT Kernel
 - The PREEMPT_RT kernel is used to reduce interrupts and allow the elevation of certain processes to high priorities
@@ -60,7 +60,7 @@ Below is a table containing the materials we purchased to complete the installat
 #### Replacement heatsink
 - Cassie has two heatsinks in the pelvis assembly that transfer the heat from the NUC and the Target PC to the aluminum chassis
 - The existing heatsink for the NUC was not compatible with the new NUC because the cpu on the new NUC is located in a slightly different position.
-- Our solution was to simply machine a new heatsink out of copper that offsets cutout location. This required access to a mill and taps
+- Our solution was to simply machine a new heatsink out of copper that offsets cutout location. This required access to a mill and taps. The tolerances are quite tight, and we found it beneficial to consult with the department machinists for guidance. 
 - [drawing](https://github.com/DAIRLab/cassie_documentation/files/9245640/modded_heatsink.pdf)
 
 
