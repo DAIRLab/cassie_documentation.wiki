@@ -15,7 +15,7 @@ The improved specifications and improvements to controller performance when test
 | Max CPU frequency  | 4.00 GHz | 4.70 GHz |
 | Design Power  | 28W | 28W |
 | Onboard RAM (as configured) | 32GB | 32GB |
-| [QP-based Walking Controller Frequency (Hz)](https://github.com/DAIRLab/dairlib/blob/master/examples/Cassie/run_osc_walking_controller_alip.cc) | ~500Hz | ~1000Hz |
+| [QP-based Walking Controller](https://github.com/DAIRLab/dairlib/blob/master/examples/Cassie/run_osc_walking_controller_alip.cc) Frequency (Hz) | ~500Hz | ~1000Hz |
 | QP-based Running Controller Frequency (Hz) | ~660Hz | ~1500Hz |
 
 Testing on the physical robot for extended periods of time showed a 2 - 2.5x improvement to solve times, likely a combination of the additional cores and faster single thread performance. Anecdotally, we also observed better thermal performance with the new NUC.
