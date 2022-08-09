@@ -38,7 +38,7 @@ Below is a table containing the materials we purchased to complete the installat
 | Phillips head screwdrivers | | |
 
 ### Notable Obstacles
-- newer generations of intel nucs have shifted the cpu position. This caused issues as the heatsink for the old nuc is not compatible with the new nuc. Our solution was to machine a new heatsink
+- Newer generations of intel nucs have shifted the cpu position. This caused issues as the heatsink for the old nuc is not compatible with the new nuc. Our solution was to machine a new heatsink
 - Some other peripherals also changed with newer generations of nucs, we do not currently use additional peripherals but this may be a consideration for some labs
 
 
