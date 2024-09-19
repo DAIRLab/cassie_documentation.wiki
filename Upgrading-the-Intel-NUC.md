@@ -53,7 +53,7 @@ Below is a table containing the materials we purchased to complete the installat
 
 #### Connection with the Target-PC
 - Our Target PC is running the UdpRealTime bootable supplied by Agility Robotics
-- Our NUC communicates with the Target PC through UDP using the static address 10.10.10.100. This is a wired connection that needs to be configured manually. We found it easiest to start up the NUC with graphics and set it up through the network settings GUI in Ubuntu.
+- Our NUC communicates with the Target PC through UDP using the static address 10.10.10.100. This is a wired connection that needs to be configured manually. We found it easiest to start up the NUC with graphics and set it up through the network settings GUI in Ubuntu. In the Ubuntu network configuration for the NUC's PCI Ethernet port, under IPv4, set the configuration to manual. Then set the **IP address to 10.10.10.100**, and the **subnet mask to 255.255.255.0**. Turn off IPv6. 
   
 ### Physical Installation
 
